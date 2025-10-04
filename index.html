@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+<title>FANoFAN</title>
+<style>
+    body{
+        padding-top: 70px;
+    }
+    .custom-carousel{
+        width: 100%;
+        margin: 20px auto;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgb(0, 0, 0, 0.3);
+        
+        
+    }
+  
+    .card img{
+        border-radius: 13px;
+    }
+  
+      .paragraph{
+        margin-top: 80px;
+        margin-left: 10px;
+        margin-bottom: 20px;
+      }
+      .card-body{
+        border: 1px;
+        margin-bottom: 10px;
+        
+      }
+      .navbar{
+        background: linear-gradient(100deg,#00c6ff, #0072ff);
+        box-shadow: 0 2px 10px rgba(0,0, 0, 0.2);
+        
+      }
+      .navbar img{
+        animation-name: fanSpin;
+        animation-duration: 1s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+      }
+
+      @keyframes fanSpin {
+        from{
+            transform: rotate(0deg);
+        }
+        to{
+            transform: rotate(360deg);
+        }
+      }
+      .navbar-brand h1{
+        font-size: 28px;
+        font-weight: 700;
+        color: white;
+        letter-spacing: 1px;
+      }
+      .nav-link{
+        font-weight: 500;
+        color: white !important;
+        margin-right: 10px;
+
+
+      }
+      section h1{
+        color: #0072ff;
+      }
+      .card{
+        border-radius: 20px;
+        transition: all 0.5s ease;
+      }
+      .card:hover{
+        transform: translateY(-3px);
+        scale: 1.03;
+        box-shadow: 0 10px 25px rgba(0,0, 0, 0.2);
+      }
+      section img{
+        height: 500px;
+        width: 600px;
+
+      }
+      footer{
+           background: linear-gradient(90deg,#00c6ff, #0072ff);
+      }
+      .btn{
+          background: linear-gradient(90deg,#00c6ff, #0072ff);
+          border-radius: 10px;
+        
+      }
+      .btn:hover{
+        border-radius: 20px;
+        color: white;}
+        
+    html, body {
+  overflow-x: hidden;
+}
+
+/* Row ke negative margins aur AOS shift ka fix */
+[data-aos] {
+  overflow-x: hidden;
+  position: relative;
+}
+
+.row {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+
+
+       
+        
+     
+      
+</style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-info fixed-top">
+        <div class="container-fluid">
+            <img src="assets/17433096.png" alt="" style="width: 60px; height: 60px;">
+            <a class="navbar-brand text-warning" href="index.html"><h1>FANoFAN</h1></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+            <div class="collapse navbar-collapse " id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a> 
+
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="About.html">About</a> 
+
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="" id="categoriesDropdown" role="button" data-bs-toggle="dropdown">Categories</a>
+                        <ul class="dropdown-menu" aria-labelledby="categoriesDropdown">
+                            <li>
+                                <a class="dropdown-item" href="CeilingFan.html">Ceiling</a>
+                            </li>
+                             <li>
+                                <a class="dropdown-item" href="TableFan.html">Table</a>
+                            </li>
+                             <li>
+                                <a class="dropdown-item" href="ExaustFan.html">Exuast FAns</a>
+
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="Gallery.html">Gellary</a>
+                            </li>
+
+
+                        </ul>
+
+                    </li>
+                
+                   
+                     <li>
+                        <a class="nav-link" href="Contact.html">Contect</a>
+                     </li>
+                 
+                  
+                  
+                    <li class="nav-item">
+                        <a class="nav-link" href="Feedback.html">Feedback</a>
+
+                    </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="sitemap.html">SiteMap</a>
+
+                    </li>
+                    
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <section class="">
+        
+        <div class="container">
+        <div id="fancarousel" class="carousel slid custom-carousel" data-bs-ride="carousel" data-bs-interval="2000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/jason-anderson-CN2h4eUbFGw-unsplash.jpg" class="d-block w-100" alt="fanImg1">
+
+                </div>
+                  <div class="carousel-item ">
+                    <img src="assets/zac-gudakov-AmGPbw3ZKR4-unsplash.jpg" class="d-block w-100" alt="fanImg1">
+
+                </div>
+                  <div class="carousel-item ">
+                    <img src="assets/delaney-van-MvCW2PE9Tbg-unsplash.jpg" class="d-block w-100" alt="fanImg1">
+
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/cf6.jpeg" class="d-block w-100 " alt="">
+
+                </div>
+
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#fancarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">previous</span>
+
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#fancarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">next</span>
+
+            </button>
+
+
+        </div>
+     
+
+     </div>
+
+        <style>
+           
+        </style>
+     <h1 class="mt-2 text-center">Welcom to FANoFAN</h1>
+    </section>
+
+    <div class="paragraph">
+    <p>FANoFAN is a modern and trusted fan brand that provides high-quality fans for homes, offices, and industries. The name “FANoFAN” itself shows its meaning — a fan made for every fan, meaning it is designed for everyone’s comfort. This brand has become popular because of its excellent performance, stylish designs, and affordable prices.</p>
+    </div>
+    <div class="container-fluid" data-aos="fade-left" data-aos-duration="2000">
+        <div class="row mb-3 ">
+            <div class="col-md-4">
+                <div class="card d-flex justify-content-center">
+                  
+                    <div class="card-body">
+                    <img src="assets/fan3.webp" class="img-fluid d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Ceiling Fan</h3>
+                    <p>A ceiling fan is fixed on the roof and helps to keep the room cool. It runs on electricity and has blades that move  air around. Ceiling fans are used in homes, schools, and offices. </p>
+                   <a href="CeilingFan.html" class="btn mt-2 mb-1"> See more</a>
+                  
+
+                </div>
+                </div>
+
+            </div>
+             <div class="col-md-4 ">
+                <div class="card ">
+                    <div class="card-body">
+                    <img src="assets/ceiling-fan-top-room-decoration.jpg" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Ceiling Fan</h3>
+                    <p>A ceiling fan is fixed on the roof and helps to keep the room cool. It runs on electricity and has blades that move air around. Ceiling fans are used in homes, schools, and offices. </p>
+                  <a href="CeilingFan.html" class="btn mt-2 mb-1 "> See more</a>
+
+                </div>
+                </div>
+
+            </div>
+             <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                    <img src="assets/ceiling-fan.jpg" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Ceiling Fan</h3>
+                    <p>A ceiling fan is fixed on the roof and helps to keep the room cool. It runs on electricity and has blades that move air around. Ceiling fans are used in homes, schools, and offices.</p>
+<a href="CeilingFan.html" class="btn mt-2 mb-1 "> See more</a>
+                </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="container-fluid" data-aos="fade-right" data-aos-duration="2000">
+        <div class="row mb-3">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                    <img src="assets/delaney-van-MvCW2PE9Tbg-unsplash.jpg" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Table Fan</h3>
+                    <p>A table fan is a small, portable fan used to keep the room cool. It is easy to move, has speed control, and spreads air evenly. It is useful in homes and office,indestries,etc </p>
+                      <a href="TableFAn.html" class="btn mt-2 mb-1">See more</a>
+
+                </div>
+                </div>
+
+            </div>
+             <div class="col-md-4">
+                <div class="card ">
+                    <div class="card-body">
+                    <img src="assets/table fan2.webp" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Table Fan</h3>
+                    <p>A table fan is a small, portable fan used to keep the room cool. It is easy to move, has speed control, and spreads air evenly. It is useful in homes and office,indestries,etc </p>
+<a href="TableFAn.html" class="btn mt-2 mb-1 "> See more</a>
+                </div>
+                </div>
+
+            </div>
+             <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                    <img src="assets/beautiful.webp" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Table Fan</h3>
+                    <p>A table fan is a small, portable fan used to keep the room cool. It is easy to move, has speed control, and spreads air evenly. It is useful in homes and office,indestries,et</p>
+<a href="TableFAn.html" class="btn mt-2 mb-1 "> See more</a>
+
+                </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="container-fluid" data-aos="fade-left" data-aos-duration="2000">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                    <img src="assets/table fan2.webp" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Exhaust Fan</h3>
+                    <p>An exhaust fan is used to remove hot air, smoke, and bad smells from a room. It helps keep the air freshand clean. Exhaust fans are mostly used in kitchens and bathrooms  </p>
+                      <a href="ExaustFan.html" class="btn mt-2 mb-1">See more</a>
+
+                </div>
+                </div>
+
+            </div>
+             <div class="col-md-4">
+                <div class="card ">
+                    <div class="card-body">
+                    <img src="assets/exhaust.jpg" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Exhaust Fan</h3>
+                    <p>An exhaust fan is used to remove hot air, smoke, and bad smells from a room. It helps keep the air fresh and clean. Exhaust fans are mostly used in kitchens and bathrooms </p>
+<a href="ExaustFan.html" class="btn mt-2 mb-1 "> See more</a>
+
+                </div>
+                </div>
+
+            </div>
+             <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                    <img src="assets/exhaust2.webp" class="img-fluid  d-block mx-auto" alt="" style="height: 280px;">
+                    <h3 class="text-center text-primary">Exhaust Fan</h3>
+                    <p>An exhaust fan is used to remove hot air, smoke, and bad smells from a room. It helps keep the air fresh and clean. Exhaust fans are mostly used in kitchens and bathrooms</p>
+<a href="ExaustFan.html" class="btn mt-2 mb-1 "> See more</a>
+
+                </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <footer class="text-center text-lg-start bg-dark text-white pt-5  mt-5">
+        <div class="container text-center text-md-start">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-3">FANoFAN </h5>
+                    <p>FANoFAN is your trusted source for high quality fans.
+                        From Ceiling to DC fans,we provide durable and energy-efficient cooling solution for every home.
+
+
+                    </p>
+
+                 
+                    
+
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <h6 class="text-uppercase fw-bold mb-3">Quick links</h6>
+                    <p><a href="index.html" class="text-white text-decoration-none">Home</a></p>
+                      <p><a href="About.html" class="text-white text-decoration-none">About US</a></p>
+                        <p><a href="Gallery.html" class="text-white text-decoration-none">Gallery</a></p>
+                          <p><a href="Contact.html" class="text-white text-decoration-none">Contact</a></p>
+
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="text-uppercase fw-bold mb-3">Contact</h6>
+                    <p><i class="fas fa-home me-2"></i>Karachi Pakistan</p>
+                        <p><i class="fas fa-envelope me-2"></i>FANoFAN.com@gmail.com</p>
+                            <p><i class="fas fa-phone me-2"></i>03012489429</p>
+                            <div class="mt-3">
+                                <a href="" class="text-white me-3">
+                                    <i class="fab fa-facebook-f fs-5"></i>
+                                </a>
+                                 <a href="" class="text-white me-3">
+                                    <i class="fab fa-instagram fs-5"></i>
+                                </a>
+                                 <a href="" class="text-white me-3">
+                                    <i class="fab fa-youtube fs-5"></i>
+                                </a>
+                                 <a href="" class="text-white me-3">
+                                    <i class="fab fa-twitter fs-5"></i>
+                                </a>
+
+                            </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+        <hr class="my-5 text-warning">
+        <div class="text-center">
+            2025 FANoFAN |All rights Reserved
+
+        </div>
+
+    </footer>
+
+
+          
+   
+ 
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
