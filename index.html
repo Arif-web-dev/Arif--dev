@@ -12,6 +12,17 @@
 <link rel="stylesheet" href="assets/css/style.css">
 <title>FANoFAN</title>
 <style>
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+
+    }
+      html, body {
+    overflow-x: hidden;
+    width: 100%;
+    padding-top: 70px;
+  }
     body{
         padding-top: 70px;
     }
@@ -24,16 +35,16 @@
         
         
     }
-  
     .card img{
-        border-radius: 13px;
-    }
-  
-      .paragraph{
-        margin-top: 80px;
-        margin-left: 10px;
-        margin-bottom: 20px;
-      }
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 13px;
+  }
+   .paragraph{
+    margin: 40px 10px 20px 10px;
+  }
       .card-body{
         border: 1px;
         margin-bottom: 10px;
@@ -45,20 +56,15 @@
         
       }
       .navbar img{
-        animation-name: fanSpin;
-        animation-duration: 1s;
-        animation-iteration-count: infinite;
-        animation-timing-function: linear;
-      }
+    width: 50px;
+    height: 50px;
+    animation: fanSpin 1s linear infinite;
+  }
 
-      @keyframes fanSpin {
-        from{
-            transform: rotate(0deg);
-        }
-        to{
-            transform: rotate(360deg);
-        }
-      }
+  @keyframes fanSpin {
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg);}
+  }
       .navbar-brand h1{
         font-size: 28px;
         font-weight: 700;
@@ -75,6 +81,11 @@
       section h1{
         color: #0072ff;
       }
+        .carousel-item img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
       .card{
         border-radius: 20px;
         transition: all 0.5s ease;
@@ -84,11 +95,10 @@
         scale: 1.03;
         box-shadow: 0 10px 25px rgba(0,0, 0, 0.2);
       }
-      section img{
-        height: 500px;
-        width: 600px;
-
-      }
+       section img{
+    width: 100%;
+    height: auto;
+  }
       footer{
            background: linear-gradient(90deg,#00c6ff, #0072ff);
       }
@@ -105,7 +115,7 @@
   overflow-x: hidden;
 }
 
-/* Row ke negative margins aur AOS shift ka fix */
+
 [data-aos] {
   overflow-x: hidden;
   position: relative;
